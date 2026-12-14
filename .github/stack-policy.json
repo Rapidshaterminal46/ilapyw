@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "source_registry": "ArturSepp/scripts/public_registry.json",
+  "import": "qis",
+  "core": [],
+  "optional": [],
+  "forbidden": [
+    "bbg_fetch",
+    "factorlasso",
+    "factormodels",
+    "goal_based_allocation",
+    "optimalportfolios",
+    "option_chain_analytics",
+    "privateassets",
+    "stochvolmodels",
+    "trendfollowing",
+    "vanilla_option_pricers"
+  ],
+  "optional_adapters": [],
+  "development_imports": [
+    {
+      "path": "src/qis/fx/run_local/fx_rates_data_run.py",
+      "function": "run_local",
+      "modules": [
+        "bbg_fetch"
+      ],
+      "reason": "Existing source-only Bloomberg development runner; not a runtime dependency."
+    },
+    {
+      "path": "examples/factsheets/using_bbg_fetch/europe_futures.py",
+      "modules": ["bbg_fetch"],
+      "reason": "Relocated existing Bloomberg-only maintainer example; excluded from package runtime."
+    },
+    {
+      "path": "examples/factsheets/using_bbg_fetch/momentum_indices.py",
+      "modules": ["bbg_fetch"],
+      "reason": "Relocated existing Bloomberg-only maintainer example; excluded from package runtime."
+    }
+  ]
+}

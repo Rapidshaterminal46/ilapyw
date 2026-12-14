@@ -1,0 +1,16 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Portable defaults; no private configuration is needed for public examples.
+# This release-checked file beside local_path.py is the default configuration.
+# Select another YAML explicitly with settings_path; see README.md beside this file.
+
+RESOURCE_PATH: '~/.qis/resources'
+
+LOCAL_RESOURCE_PATH: '~/.qis/resources'
+
+UNIVERSE_PATH: '~/.qis/resources/universes'
+
+OUTPUT_PATH: '~/.qis/outputs'
+
+# Inert placeholder for optional database users; no database is configured.
+AWS_POSTGRES:
+  "postgresql://user:password@database:port"
