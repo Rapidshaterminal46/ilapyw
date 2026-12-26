@@ -4104,3 +4104,4 @@ Initial public release.
 Versions between 1.0.1 ↔ 2.0.0 and 2.0.2 onwards (prior to the next
 release) have not been backfilled. Run `git log --tags --oneline` for
 release-by-release commit history.
+- 2026-12-26: maintenance note
